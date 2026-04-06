@@ -1,0 +1,227 @@
+{
+  "dutySchedule": [
+    { "day": "Sunday", "faculty": "MR Md. Irfan Hossain", "course": "PHY101", "section": "L3", "room": "PHY101L", "time": "13:00 - 14:30", "sods": "Sadiya, Fatema" },
+    { "day": "Sunday", "faculty": "MR Md. Irfan Hossain", "course": "PHY101", "section": "L4", "room": "PHY101L", "time": "14:40 - 16:10", "sods": "Happy, Arafat" },
+    { "day": "Sunday", "faculty": "DR Mohammad Majidur Rahman", "course": "PHY101", "section": "L5", "room": "PHY101L", "time": "16:20 - 17:50", "sods": "Faridul, Mehal" },
+    { "day": "Monday", "faculty": "DR Abu Zafur Ziauddin Ahmed", "course": "PHY101", "section": "L2", "room": "PHY101L", "time": "13:00 - 14:30", "sods": "Sadiya, Juyairia" },
+    { "day": "Monday", "faculty": "MR Salvin Mustakim", "course": "PHY101", "section": "L7", "room": "PHY101L", "time": "11:20 - 12:50", "sods": "Arafat, Juyairia" },
+    { "day": "Monday", "faculty": "DR Suranjan Kumar Das", "course": "PHY101", "section": "L9", "room": "PHY101L", "time": "14:40 - 16:10", "sods": "Nisha, Fatema" },
+    { "day": "Monday", "faculty": "DR Abu Zafur Ziauddin Ahmed", "course": "PHY101", "section": "L10", "room": "PHY101L", "time": "16:20 - 17:50", "sods": "Tanjeel, Faridul" },
+    { "day": "Monday", "faculty": "MR Salvin Mustakim", "course": "PHY102", "section": "L2", "room": "PHY102L", "time": "9:40 - 11:10", "sods": "Mehal, Tanjeel" },
+    { "day": "Monday", "faculty": "DR Suranjan Kumar Das", "course": "PHY102", "section": "L5", "room": "PHY102L", "time": "13:00 - 14:30", "sods": "Mushfika, Arafat" },
+    { "day": "Monday", "faculty": "DR Suranjan Kumar Das", "course": "PHY102", "section": "L6", "room": "PHY102L", "time": "16:20 - 17:50", "sods": "Hemal, Nisha" },
+    { "day": "Monday", "faculty": "MR Md. Irfan Hossain", "course": "PHY102", "section": "L7", "room": "PHY102L", "time": "14:40 - 16:10", "sods": "Happy, Jobayer" },
+    { "day": "Monday", "faculty": "DR Mahbub Alam", "course": "PHY103", "section": "L1", "room": "PHY101L", "time": "9:40 - 11:10", "sods": "N/A" },
+    { "day": "Tuesday", "faculty": "MR Salvin Mustakim", "course": "PHY101", "section": "L12", "room": "PHY101L", "time": "9:40 - 11:10", "sods": "Nisha, Fatema" },
+    { "day": "Tuesday", "faculty": "MR Md. Irfan Hossain", "course": "PHY102", "section": "L1", "room": "PHY102L", "time": "9:40 - 11:10", "sods": "Mushfika, Jobayer" },
+    { "day": "Tuesday", "faculty": "DR Mohammad Majidur Rahman", "course": "PHY102", "section": "L3", "room": "PHY102L", "time": "16:20 - 17:50", "sods": "Hemal, Faridul" },
+    { "day": "Tuesday", "faculty": "MR Md. Irfan Hossain", "course": "PHY102", "section": "L8", "room": "PHY102L", "time": "11:20 - 12:50", "sods": "Happy, Fatema" },
+    { "day": "Tuesday", "faculty": "MR Md. Irfan Hossain", "course": "PHY102", "section": "L9", "room": "PHY102L", "time": "13:00 - 14:30", "sods": "Happy, Sadiya" },
+    { "day": "Wednesday", "faculty": "DR Mahbub Alam", "course": "PHY101", "section": "L1", "room": "PHY101L", "time": "9:40 - 11:10", "sods": "Mehal, Tanjeel" },
+    { "day": "Wednesday", "faculty": "MR Salvin Mustakim", "course": "PHY101", "section": "L6", "room": "PHY101L", "time": "11:20 - 12:50", "sods": "Mehal, Juyairia" },
+    { "day": "Wednesday", "faculty": "MR Salvin Mustakim", "course": "PHY101", "section": "L8", "room": "PHY101L", "time": "14:40 - 16:10", "sods": "Nisha, Jobayer" },
+    { "day": "Wednesday", "faculty": "DR Ain-ul Huda", "course": "PHY101", "section": "L14", "room": "PHY101L", "time": "13:00 - 14:30", "sods": "Juyairia, Jobayer" },
+    { "day": "Wednesday", "faculty": "DR Bablu Chandra Das", "course": "PHY102", "section": "L4", "room": "PHY102L", "time": "13:00 - 14:30", "sods": "Arafat, Sadiya" },
+    { "day": "Wednesday", "faculty": "DR Bablu Chandra Das", "course": "PHY121", "section": "L1", "room": "PHY121L", "time": "14:40 - 16:10", "sods": "Hemal, Mushfika" },
+    { "day": "Wednesday", "faculty": "DR Bablu Chandra Das", "course": "PHY121", "section": "L2", "room": "PHY121L", "time": "16:20 - 17:50", "sods": "Tanjeel, Hemal" }
+  ],
+  "sodDetails": [
+    { "serial": "1", "id": "2411785", "name": "Md.Sheikh Faridul Islam", "phone": "018240945520", "supervisor": "Dr. Farhad Alam" },
+    { "serial": "2", "id": "2230136", "name": "Mehal Khan", "phone": "01724213918", "supervisor": "Dr. Mohammad Mostafa Kamal" },
+    { "serial": "3", "id": "2420944", "name": "Jobayer Rahman", "phone": "01323411998", "supervisor": "Dr. Jewel Kumar Ghosh" },
+    { "serial": "4", "id": "2311493", "name": "Imtia Amir Nisha", "phone": "01923973766", "supervisor": "Dr. Asma Begum" },
+    { "serial": "5", "id": "2430794", "name": "Rashedur Rahman Arafat", "phone": "01676376677", "supervisor": "Dr. Asma Begum" },
+    { "serial": "6", "id": "2430829", "name": "Md.Saif Al Islam Hemal", "phone": "01706261155", "supervisor": "Dr. Shipra Banik" },
+    { "serial": "7", "id": "2220493", "name": "Md Mohshin Uddin", "phone": "01980463164", "supervisor": "Dr. Rifat Ara Rouf" },
+    { "serial": "8", "id": "2330003", "name": "Jannati Nur Fatema", "phone": "01763723767", "supervisor": "Khadiza Akter Eme" },
+    { "serial": "9", "id": "2230059", "name": "Sumaiya Nasrin Sadiya", "phone": "01824552523", "supervisor": "Dr. Md. Mahbub Alam" },
+    { "serial": "10", "id": "2021315", "name": "Nabila Naushin", "phone": "01601670297", "supervisor": "Md. Ashraful Babu" },
+    { "serial": "11", "id": "2431973", "name": "Tanjeel Rahman", "phone": "01876241228", "supervisor": "Nayema Islam Nima" },
+    { "serial": "13", "id": "2430798", "name": "Momotaj Akther Happy", "phone": "01403803408", "supervisor": "MR Tapan Biswas" },
+    { "serial": "14", "id": "2230049", "name": "Mushfika Ali Ema", "phone": "01618391938", "supervisor": "DR Dr. Md. Alim Hossen" },
+    { "serial": "15", "id": "2430936", "name": "Juyairia Benta Alam", "phone": "01305693967", "supervisor": "Mohammd Manir Hossain Mollah" }
+  ],
+  "facultyClasses": [
+    { "serial": "1", "faculty": "Dr. Farhad Alam", "course": "PHY102", "section": "2BC5013-S", "courseName": "University Physics-II", "days": "MW", "time": "9:40 - 11:10", "exam": "18 Dec, 8:00-10:00" },
+    { "serial": "1", "faculty": "Dr. Farhad Alam", "course": "PHY102", "section": "4BC6009-S", "courseName": "University Physics-II", "days": "ST", "time": "9:40 - 11:10", "exam": "15 Dec, 8:00-10:00" },
+    { "serial": "2", "faculty": "DR. Mohammad Mostofa Kamal", "course": "PHY102", "section": "1BC6008-S", "courseName": "University Physics-II", "days": "ST", "time": "11:20 - 12:50", "exam": "14 Dec, 11:00-1:00" },
+    { "serial": "2", "faculty": "DR. Mohammad Mostofa Kamal", "course": "PHY121", "section": "1BC6009-S", "courseName": "Physics-II", "days": "ST", "time": "13:00 - 14:30", "exam": "15 Dec, 11:00-1:00" },
+    { "serial": "2", "faculty": "DR. Mohammad Mostofa Kamal", "course": "PHY304", "section": "1C6007-S", "courseName": "Quantum Mechanics –I", "days": "MW", "time": "13:00 - 14:30", "exam": "18 Dec, 11:00-1:00" },
+    { "serial": "3", "faculty": "DR Mohammed Anwer", "course": "MAT121,MAT212", "section": "2BC6007-S", "courseName": "Probability & Statistics for Science and Engineering", "days": "ST", "time": "9:40 - 11:10", "exam": "15 Dec, 8:00-10:00" },
+    { "serial": "3", "faculty": "DR Mohammed Anwer", "course": "MAT121,MAT212", "section": "4BC6007-S", "courseName": "Probability & Statistics for Science and Engineering", "days": "ST", "time": "11:20 - 12:50", "exam": "14 Dec, 11:00-1:00" },
+    { "serial": "3", "faculty": "DR Mohammed Anwer", "course": "MAT230,MAT301", "section": "4BC6007-S", "courseName": "Ordinary Differential Equations with applications-I", "days": "MW", "time": "9:40 - 11:10", "exam": "18 Dec, 8:00-10:00" },
+    { "serial": "3", "faculty": "DR Asma Begum", "course": "MAT104,MAT111", "section": "9BC5014-S", "courseName": "Calculus and analytical geometry", "days": "ST", "time": "14:40 - 16:10", "exam": "14 Dec, 2:00-4:00" },
+    { "serial": "3", "faculty": "DR Asma Begum", "course": "PHY101,PHY111", "section": "1BC6008-S", "courseName": "University Physics-I", "days": "MW", "time": "11:20 - 12:50", "exam": "17 Dec, 11:00-1:00" },
+    { "serial": "3", "faculty": "DR Asma Begum", "course": "PHY101,PHY111", "section": "4MK4010-S", "courseName": "University Physics-I", "days": "ST", "time": "13:00 - 14:30", "exam": "15 Dec, 11:00-1:00" },
+    { "serial": "3", "faculty": "DR Asma Begum", "course": "PHY202", "section": "1C6002-S", "courseName": "Atomic, Molecular and Laser Physics", "days": "MW", "time": "9:40 - 11:10", "exam": "18 Dec, 8:00-10:00" },
+    { "serial": "3", "faculty": "DR Asma Begum", "course": "PHY207", "section": "1A4L04-S", "courseName": "Basic Electronics", "days": "MW", "time": "8:00 - 9:30", "exam": "17 Dec, 8:00-10:00" },
+    { "serial": "3", "faculty": "DR Asma Begum", "course": "PHY499", "section": "2FT-S", "courseName": "Project in Physics", "days": "A", "time": "8:00 - 9:30", "exam": "" },
+    { "serial": "4", "faculty": "DR Shipra Banik", "course": "MAT121,MAT212", "section": "3BC6008-S", "courseName": "Probability & Statistics for Science and Engineering", "days": "ST", "time": "9:40 - 11:10", "exam": "15 Dec, 8:00-10:00" },
+    { "serial": "4", "faculty": "DR Shipra Banik", "course": "MAT211", "section": "5BC6009-S", "courseName": "Probability & Statistics", "days": "MW", "time": "9:40 - 11:10", "exam": "18 Dec, 8:00-10:00" },
+    { "serial": "4", "faculty": "DR Shipra Banik", "course": "MAT489", "section": "1C2003-S", "courseName": "Special Topics", "days": "MW", "time": "13:00 - 14:30", "exam": "18 Dec, 11:00-1:00" },
+    { "serial": "5", "faculty": "DR Rifat Ara Rouf", "course": "MAT203,MAT222,PHY222", "section": "6BC5014-S", "courseName": "Linear Algebra- vectors and matrices", "days": "ST", "time": "13:00 - 14:30", "exam": "15 Dec, 11:00-1:00" },
+    { "serial": "5", "faculty": "DR Rifat Ara Rouf", "course": "MAT230,MAT301", "section": "1C6005-S", "courseName": "Ordinary Differential Equations with applications -II", "days": "MW", "time": "16:20 - 17:50", "exam": "18 Dec, 2:00-4:00" },
+    { "serial": "5", "faculty": "DR Rifat Ara Rouf", "course": "MAT450", "section": "1C2002-S", "courseName": "Computational Methods II", "days": "MW", "time": "11:20 - 12:50", "exam": "17 Dec, 11:00-1:00" },
+    { "serial": "6", "faculty": "DR Md. Readul Mahmud", "course": "PHY101L", "section": "6PLab-S", "courseName": "University Physics-I", "days": "M", "time": "9:40 - 11:10", "exam": "" },
+    { "serial": "6", "faculty": "DR Md. Readul Mahmud", "course": "PHY305", "section": "1C3003-S", "courseName": "Digital Electronics", "days": "MW", "time": "14:40 - 16:10", "exam": "" },
+    { "serial": "6", "faculty": "DR Md. Readul Mahmud", "course": "PHY305L", "section": "1PLab2-S", "courseName": "Digital Electronics Lab-VI", "days": "W", "time": "11:20 - 12:50", "exam": "" },
+    { "serial": "7", "faculty": "DR Khan Muhammad Bin Asad", "course": "AST301", "section": "1MK5010-S", "courseName": "Introduction to Astrophysics", "days": "ST", "time": "11:20 - 12:50", "exam": "14 Dec, 11:00-1:00" },
+    { "serial": "7", "faculty": "DR Khan Muhammad Bin Asad", "course": "PHY100,AST100", "section": "1MK4004-S", "courseName": "Physics for the Next Generation", "days": "MW", "time": "9:40 - 11:10", "exam": "18 Dec, 8:00-10:00" },
+    { "serial": "7", "faculty": "DR Khan Muhammad Bin Asad", "course": "PHY100,AST100", "section": "2BC6007-S", "courseName": "Physics for the Next Generation", "days": "MW", "time": "13:00 - 14:30", "exam": "18 Dec, 11:00-1:00" },
+    { "serial": "7", "faculty": "DR Khan Muhammad Bin Asad", "course": "PHY100,AST100", "section": "BC4012-S", "courseName": "Physics for the Next Generation", "days": "MW", "time": "16:20 - 17:50", "exam": "18 Dec, 2:00-4:00" },
+    { "serial": "8", "faculty": "DR Jewel Kumar Ghosh", "course": "PHY101,PHY111", "section": "2MK4008-S", "courseName": "University Physics-I", "days": "MW", "time": "9:40 - 11:10", "exam": "18 Dec, 8:00-10:00" },
+    { "serial": "8", "faculty": "DR Jewel Kumar Ghosh", "course": "PHY303", "section": "1C2003-S", "courseName": "Radiation and Statistical Mechanics", "days": "ST", "time": "9:40 - 11:10", "exam": "15 Dec, 8:00-10:00" },
+    { "serial": "8", "faculty": "DR Jewel Kumar Ghosh", "course": "PHY430", "section": "1C5007-S", "courseName": "Relativity: Special & General", "days": "ST", "time": "14:40 - 16:10", "exam": "14 Dec, 2:00-4:00" },
+    { "serial": "9", "faculty": "DR Mahbub Alam", "course": "MAT100", "section": "4C5002-S", "courseName": "Basic University Mathematics I", "days": "MW", "time": "13:00 - 14:30", "exam": "18 Dec, 11:00-1:00" },
+    { "serial": "9", "faculty": "DR Mahbub Alam", "course": "MAT101", "section": "6C3005-S", "courseName": "Intermediate University Mathematics II", "days": "ST", "time": "9:40 - 11:10", "exam": "15 Dec, 8:00-10:00" },
+    { "serial": "9", "faculty": "DR Mahbub Alam", "course": "PHY101,PHY111", "section": "3BC7002-S", "courseName": "University Physics-I", "days": "ST", "time": "8:00 - 9:30", "exam": "14 Dec, 8:00-10:00" },
+    { "serial": "9", "faculty": "DR Mahbub Alam", "course": "PHY101L", "section": "1PLab-S", "courseName": "University Physics-I Lab", "days": "W", "time": "9:40 - 11:10", "exam": "" },
+    { "serial": "9", "faculty": "DR Mahbub Alam", "course": "PHY102", "section": "3MK5009-S", "courseName": "University Physics-II", "days": "ST", "time": "13:00 - 14:30", "exam": "15 Dec, 11:00-1:00" },
+    { "serial": "9", "faculty": "DR Mahbub Alam", "course": "PHY102L", "section": "1PLab2-S", "courseName": "University Physics-II Lab", "days": "M", "time": "11:20 - 12:50", "exam": "" },
+    { "serial": "9", "faculty": "DR Mahbub Alam", "course": "PHY102L", "section": "3PLab2-S", "courseName": "University Physics-II Lab", "days": "S", "time": "11:20 - 12:50", "exam": "" },
+    { "serial": "10", "faculty": "MS Samina Prodhan", "course": "MAT121,MAT212", "section": "7BC5014-S", "courseName": "Probability & Statistics for Science and Engineering", "days": "MW", "time": "11:20 - 12:50", "exam": "17 Dec, 11:00-1:00" },
+    { "serial": "10", "faculty": "MS Samina Prodhan", "course": "MAT121,MAT212", "section": "8MK4008-S", "courseName": "Probability & Statistics for Science and Engineering", "days": "ST", "time": "11:20 - 12:50", "exam": "14 Dec, 11:00-1:00" },
+    { "serial": "10", "faculty": "MS Samina Prodhan", "course": "MAT211", "section": "7C3004-S", "courseName": "Probability & Statistics", "days": "ST", "time": "14:40 - 16:10", "exam": "14 Dec, 2:00-4:00" },
+    { "serial": "10", "faculty": "MS Samina Prodhan", "course": "MAT211", "section": "11BC6012-S", "courseName": "Probability & Statistics", "days": "MW", "time": "9:40 - 11:10", "exam": "18 Dec, 8:00-10:00" },
+    { "serial": "11", "faculty": "MR Nadim Ahmed", "course": "MAT100", "section": "3BC9017-S", "courseName": "Basic University Mathematics I", "days": "ST", "time": "8:00 - 9:30", "exam": "14 Dec, 8:00-10:00" },
+    { "serial": "11", "faculty": "MR Nadim Ahmed", "course": "MAT101", "section": "10BC5002-S", "courseName": "Intermediate University Mathematics II", "days": "MW", "time": "9:40 - 11:10", "exam": "18 Dec, 8:00-10:00" },
+    { "serial": "11", "faculty": "MR Nadim Ahmed", "course": "MAT101", "section": "12BC5013-S", "courseName": "Intermediate University Mathematics II", "days": "ST", "time": "14:40 - 16:10", "exam": "14 Dec, 2:00-4:00" },
+    { "serial": "11", "faculty": "MR Nadim Ahmed", "course": "MAT104,MAT111", "section": "1BC5014-S", "courseName": "Calculus and analytical geometry", "days": "MW", "time": "13:00 - 14:30", "exam": "18 Dec, 11:00-1:00" },
+    { "serial": "11", "faculty": "MR Nadim Ahmed", "course": "MAT104,MAT111", "section": "7MK5004-S", "courseName": "Calculus and analytical geometry", "days": "ST", "time": "13:00 - 14:30", "exam": "15 Dec, 11:00-1:00" },
+    { "serial": "12", "faculty": "DR Md. Ashraful Babu", "course": "MAT101", "section": "16BC5002-S", "courseName": "Intermediate University Mathematics I", "days": "MW", "time": "11:20 - 12:50", "exam": "17 Dec, 11:00-1:00" },
+    { "serial": "12", "faculty": "DR Md. Ashraful Babu", "course": "MAT104,MAT111", "section": "3BC5014-S", "courseName": "Calculus and analytical geometry", "days": "ST", "time": "9:40 - 11:10", "exam": "15 Dec, 8:00-10:00" },
+    { "serial": "12", "faculty": "DR Md. Ashraful Babu", "course": "MAT203,MAT222", "section": "3BC5014-S", "courseName": "Linear Algebra- vectors and matrices", "days": "MW", "time": "9:40 - 11:10", "exam": "18 Dec, 8:00-10:00" },
+    { "serial": "12", "faculty": "DR Md. Ashraful Babu", "course": "MAT399L", "section": "1FT-S", "courseName": "Computer Assisted Mathematical Problem Solving II", "days": "T", "time": "11:20 - 12:50", "exam": "" },
+    { "serial": "13", "faculty": "DR Manir Hossain Mollah", "course": "MAT121,MAT212", "section": "3C5004-S", "courseName": "Probability & Statistics for Science and Engineering", "days": "MW", "time": "9:40 - 11:10", "exam": "18 Dec, 8:00-10:00" },
+    { "serial": "13", "faculty": "DR Manir Hossain Mollah", "course": "MAT121,MAT212", "section": "6BC6008-S", "courseName": "Probability & Statistics for Science and Engineering", "days": "MW", "time": "14:40 - 16:10", "exam": "17 Dec, 2:00-4:00" },
+    { "serial": "13", "faculty": "DR Manir Hossain Mollah", "course": "MAT211", "section": "8BC6008-S", "courseName": "Probability & Statistics", "days": "ST", "time": "14:40 - 16:10", "exam": "14 Dec, 2:00-4:00" },
+    { "serial": "14", "faculty": "Khaduza Akhter Eme", "course": "MAT100", "section": "1BC5002-S", "courseName": "Basic University Mathematics I", "days": "MW", "time": "13:00 - 14:30", "exam": "18 Dec, 11:00-1:00" },
+    { "serial": "14", "faculty": "Khaduza Akhter Eme", "course": "MAT100", "section": "2BC5002-S", "courseName": "Basic University Mathematics I", "days": "ST", "time": "8:00 - 9:30", "exam": "14 Dec, 8:00-10:00" },
+    { "serial": "14", "faculty": "Khaduza Akhter Eme", "course": "MAT101", "section": "19BC5012-S", "courseName": "Intermediate University Mathematics II", "days": "MW", "time": "11:20 - 12:50", "exam": "17 Dec, 11:00-1:00" },
+    { "serial": "14", "faculty": "Khaduza Akhter Eme", "course": "MAT210", "section": "1BC6012-S", "courseName": "Basic University Mathematics II", "days": "ST", "time": "9:40 - 11:10", "exam": "15 Dec, 8:00-10:00" },
+    { "serial": "14", "faculty": "Khaduza Akhter Eme", "course": "MAT210", "section": "2MK4009-S", "courseName": "Basic University Mathematics II", "days": "MW", "time": "9:40 - 11:10", "exam": "18 Dec, 8:00-10:00" },
+    { "serial": "15", "faculty": "Nayema Islam Nima", "course": "MAT104,MAT111", "section": "6BC5012-S", "courseName": "Calculus and analytical geometry", "days": "MW", "time": "9:40 - 11:10", "exam": "18 Dec, 8:00-10:00" },
+    { "serial": "15", "faculty": "Nayema Islam Nima", "course": "MAT104,MAT111", "section": "8BC5012-S", "courseName": "Calculus and analytical geometry", "days": "MW", "time": "13:00 - 14:30", "exam": "18 Dec, 11:00-1:00" },
+    { "serial": "15", "faculty": "Nayema Islam Nima", "course": "MAT325,MAT251,PHY306,PHY221", "section": "1BC6007-S", "courseName": "Multivariable and Vector Calculus", "days": "ST", "time": "13:00 - 14:30", "exam": "15 Dec, 11:00-1:00" }
+  ],
+  "sodClassGrid": [
+    {
+      "name": "Nabila",
+      "schedule": {
+        "Sunday": ["Nabila", "Nabila", "Nabila", "Naima", "Naima", "Nabila", "Nabila"],
+        "Monday": ["Naima", "Nabila", "Nabila", "Lam", "Nabila", "Nabila", "Nabila"],
+        "Tuesday": ["Lam", "Nabila", "Nabila", "Nabila", "Nabila", "Nabila", "Nabila"],
+        "Wednesday": ["Naima", "Nabila", "Nabila", "Lam", "Nabila", "Nabila", "Nabila", "Lam"]
+      }
+    },
+    {
+      "name": "Nisha",
+      "schedule": {
+        "Sunday": ["Nisha", "Nisha", "Nisha", "Nisha", "Nisha", "Nisha", "Nisha"],
+        "Monday": ["Nisha", "Lam", "Lam", "Lam", "Nisha", "Duty", "Duty"],
+        "Tuesday": ["Nisha", "Nisha", "Nisha", "Nisha", "Nisha", "Nisha", "Nisha"],
+        "Wednesday": ["Nisha", "Lam", "Lam", "Lam", "Nisha", "Duty", "Nisha", "Nisha"]
+      }
+    },
+    {
+      "name": "Mehal",
+      "schedule": {
+        "Sunday": ["Mehal", "Mehal", "Mehal", "Naima", "Naima", "Mehal", "Duty"],
+        "Monday": ["Mehal", "Disha", "Duty", "Mehal", "Mehal", "Mehal", "Mehal"],
+        "Tuesday": ["Disha", "Mehal", "Mehal", "Disha", "Disha", "Mehal", "Mehal"],
+        "Wednesday": ["Mehal", "Disha", "Duty", "Duty", "Mehal", "Mehal", "Mehal", "Disha"]
+      }
+    },
+    {
+      "name": "Fatema",
+      "schedule": {
+        "Sunday": ["Fatema", "Fatema", "Fatema", "Fatema", "Duty", "Fatema", "Disha"],
+        "Monday": ["Disha", "Fatima", "Shahriar Nur", "Shahriar Nur", "Shahriar Nur", "Duty", "Fatema"],
+        "Tuesday": ["Shahriar Nur", "Fatema", "Duty", "Duty", "Naima", "Fatema", "Disha"],
+        "Wednesday": ["Disha", "Fatema", "Disha", "Disha", "Shahriar Nur", "Fatema", "Fatema", "Shahriar Nur"]
+      }
+    },
+    {
+      "name": "Sadiya",
+      "schedule": {
+        "Sunday": ["Sadiya", "Sadiya", "Shahriar Nur", "Sadiya", "Duty", "Sadiya", "Sadiya"],
+        "Monday": ["Sadiya", "Sadiya", "Nushrat", "Nushrat", "Duty", "Nushrat", "Sadiya"],
+        "Tuesday": ["Sadiya", "Sadiya", "Shahriar Nur", "Sadiya", "Duty", "Sadiya", "Sadiya"],
+        "Wednesday": ["Sadiya", "Sadiya", "Nushrat", "Nushrat", "Duty", "Nushrat", "Sadiya", "Sadiya"]
+      }
+    },
+    {
+      "name": "Tanjeel",
+      "schedule": {
+        "Sunday": ["Tanjeel", "Tanjeel", "Tanjeel", "Tanjeel", "Tanjeel", "Tanjeel", "Tanjeel"],
+        "Monday": ["Tanjeel", "Tanjeel", "Duty", "Raisa", "Tanjeel", "Tanjeel", "Duty"],
+        "Tuesday": ["Tanjeel", "Tanjeel", "Tanjeel", "Tanjeel", "Tanjeel", "Tanjeel", "Tanjeel"],
+        "Wednesday": ["Tanjeel", "Tanjeel", "Duty", "Raisa", "Tanjeel", "Tanjeel", "Duty", "Tanjeel"]
+      }
+    },
+    {
+      "name": "Mushfika",
+      "schedule": {
+        "Sunday": ["Mushfika", "Mushfika", "Mushfika", "Mushfika", "Raisa", "Raisa", "Mushfika"],
+        "Monday": ["Mushfika", "Mushfika", "Mushfika", "Mushfika", "Duty", "Mushfika", "Mushfika"],
+        "Tuesday": ["Mushfika", "Mushfika", "Duty", "Mushfika", "Tanjeel", "Tanjeel", "Mushfika"],
+        "Wednesday": ["Mushfika", "Farha", "Farha", "Farha", "Mushfika", "Duty", "Mushfika", "Mushfika"]
+      }
+    },
+    {
+      "name": "Jobayer",
+      "schedule": {
+        "Sunday": ["Jobayer", "Jobayer", "Jobayer", "Jobayer", "Jobayer", "Raisa", "Raisa"],
+        "Monday": ["Jobayer", "Jobayer", "Mushfika", "Mushfika", "Jobayer", "Duty", "Jobayer"],
+        "Tuesday": ["Jobayer", "Jobayer", "Duty", "Jobayer", "Raisa", "Raisa", "Raisa"],
+        "Wednesday": ["Jobayer", "Jobayer", "Farha", "Farha", "Duty", "Duty", "Jobayer", "Jobayer"]
+      }
+    },
+    {
+      "name": "Faridul",
+      "schedule": {
+        "Sunday": ["Faridul", "Faridul", "Raisa", "Raisa", "Raisa", "Raisa", "Duty"],
+        "Monday": ["Faridul", "Roza", "Roza", "Faridul", "Faridul", "Faridul", "Duty"],
+        "Tuesday": ["Faridul", "Faridul", "Raisa", "Raisa", "Raisa", "Faridul", "Duty"],
+        "Wednesday": ["Faridul", "Faridul", "Roza", "Faridul", "Faridul", "Faridul", "Faridul", "Faridul"]
+      }
+    },
+    {
+      "name": "Hemal",
+      "schedule": {
+        "Sunday": ["Hemal", "Hemal", "Raisa", "Raisa", "Hemal", "Hemal", "Hemal"],
+        "Monday": ["Hemal", "Hemal", "Hemal", "Hemal", "Hemal", "Hemal", "Duty"],
+        "Tuesday": ["Hemal", "Hemal", "Raisa", "Raisa", "Hemal", "Hemal", "Duty"],
+        "Wednesday": ["Hemal", "Hemal", "Hemal", "Hemal", "Hemal", "Duty", "Duty", "Hemal"]
+      }
+    },
+    {
+      "name": "Momtaz",
+      "schedule": {
+        "Sunday": ["Momtaz", "Momtaz", "Raisa", "Momtaz", "Momtaz", "Duty", "Momtaz"],
+        "Monday": ["Momtaa", "Tasnia", "Tasnia", "Tasnia", "Momtaz", "Duty", "Momtaz"],
+        "Tuesday": ["Momtaz", "Raisa", "Raisa", "Duty", "Momtaz", "Momtaz", "Momtaz"],
+        "Wednesday": ["Momtaz", "Tasnia", "Tasnia", "Tasnia", "Momtaz", "Momtaz", "Momtaz", "Momtaz"]
+      }
+    },
+    {
+      "name": "Juyairia",
+      "schedule": {
+        "Sunday": ["Juyairia", "Raisa", "Raisa", "Juyairia", "Raisa", "Juyairia", "Juyairia"],
+        "Monday": ["Juyairia", "Juyairia", "Juyairia", "Duty", "Duty", "Juyairia", "Juyairia"],
+        "Tuesday": ["Juyairia", "Raisa", "Raisa", "Juyairia", "Raisa", "Juyairia", "Juyairia"],
+        "Wednesday": ["Juyairia", "Juyairia", "Juyairia", "Duty", "Duty", "Juyairia", "Juyairia", "Juyairia"]
+      }
+    },
+    {
+      "name": "Arafat",
+      "schedule": {
+        "Sunday": ["Arafat", "Raisa", "Raisa", "Duty", "Raisa", "Arafat", "Arafat"],
+        "Monday": ["Arafat", "Arafat", "Arafat", "Duty", "Duty", "Raisa", "Arafat"],
+        "Tuesday": ["Arafat", "Raisa", "Raisa", "Arafat", "Raisa", "Arafat", "Arafat"],
+        "Wednesday": ["Arafat", "Arafat", "Raisa", "Arafat", "Duty", "Raisa", "Arafat", "Arafat"]
+      }
+    }
+  ],
+  "timeSlots": ["8:00 - 9:40", "9:40 - 11:10", "11:20 - 12:50", "13:00 - 14:30", "14:40 - 16:10", "16:20 - 17:50", "18.30-21.30"]
+}
